@@ -1,28 +1,14 @@
 ## 🙋🏻‍♀️ Introducing Myself
 
-Hi, I'm Praneetha Rao, Final-year B.Tech student at **IIT Kanpur**, majoring in Mechanical Engineering. I'm passionate about using **data** and **technology** to solve real-world problems and build user-focused products.
+Hi, I'm Praneetha Rao, currently working as a **Data Scientist**; Graduated from **IIT Kanpur**, majoring in Mechanical Engineering. I'm passionate about finding solutions using data and technology for every problem
 
 
 ## 👩‍💻 About Me
 
-I enjoy working with data and am deeply interested in the fields of **data analysis**, **machine learning**, and **product thinking**.  
-My experience includes:
+At my workplace, I have worked on AI solutions to automate repetitive processes, several models to identify users to target marketing and other procees to run,  and several more dashboard to see the model performance and identiify issues 
 
-- Building ML-powered applications (e.g., RAG-based chatbot, audio classification with CNNs)
-- Designing interactive, user-friendly interfaces using **Streamlit** and **Python**
-- Conducting product and market research for social impact and startup-based projects
-
-
-## 🛠️ Tools & Technologies
-
-**Languages**: Python, SQL, C, C++  
-**Data Analysis**: Pandas, NumPy, Excel  
-**Visualization**: Matplotlib, Seaborn, Excel  
-**ML & DL**: scikit-learn, TensorFlow, PyTorch, Keras  
-
-## 📚 Projects
-
-You can find all my projects in my [repositories](https://github.com/praneeetha1?tab=repositories).  
+some of the cool projects I have been working on outside of work:
+- recipe book - import from your youtube, and websites to quickly save the recipes all at one place (still currently working on this) (https://github.com/praneeetha1/ate)
 
 
 ## 📫 Let's Connect
