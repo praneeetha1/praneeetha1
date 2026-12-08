@@ -8,7 +8,8 @@ Hi, I'm Praneetha Rao, currently working as a **Data Scientist**; Graduated from
 At my workplace, I have worked on AI solutions to automate repetitive processes, several models to identify users to target marketing and other procees to run,  and several more dashboard to see the model performance and identiify issues 
 
 some of the cool projects I have been working on outside of work:
-- recipe book - import from your youtube, and websites to quickly save the recipes all at one place (still currently working on this) (https://github.com/praneeetha1/ate)
+- Recipe book - import recipes from your youtube, and websites to quickly save the recipes all at one place, other features include managing your pantry and planning your week (still currently working on this) (https://github.com/praneeetha1/ate)
+- Steam Wrapped - as the name says, inspired by spotify wrapped! (I know steam replay exists lol)
 
 
 ## 📫 Let's Connect
